@@ -1,0 +1,2 @@
+# cp .dev.vars.sample .dev.vars
+TINFOIL_API_KEY=tk_************************************************

@@ -1,0 +1,4 @@
+name = "tinfoil-node-wasm-repro"
+main = "src/worker.js"
+compatibility_date = "2025-10-20"
+compatibility_flags = ["nodejs_compat"]

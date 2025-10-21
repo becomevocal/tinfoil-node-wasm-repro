@@ -1,0 +1,16 @@
+{
+  "name": "tinfoil-node-wasm-repro",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "wrangler dev --remote",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "tinfoil": "^0.10.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.43.0"
+  }
+}
